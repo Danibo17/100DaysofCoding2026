@@ -1,0 +1,13 @@
+public class Soal1 {
+     void tampilBiodata() {
+         String nama = "Andi";
+         int umur = 20;
+         System.out.println("Nama : " + nama);
+         System.out.println("Umur : " + umur + " tahun");
+     }
+     
+     public static void main(String[] args) {
+         Biodata obj = new Biodata();
+         obj.tampilBiodata();
+     }
+}
